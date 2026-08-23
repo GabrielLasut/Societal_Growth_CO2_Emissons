@@ -1,0 +1,32 @@
+
+cat > .gitignore <<'EOF'
+__pycache__/
+*.py[cod]
+*.so
+.env
+.env.*
+*.sqlite3
+*.log
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.pytest_cache/
+.coverage
+pip-wheel-metadata/
+dist/
+build/
+venv/
+env/
+.venv/
+EOF
+
+cat > requirements.txt <<'EOF'
+pandas
+numpy
+statsmodels
+linearmodels
+scipy
+jupyter
+ipykernel
+EOF
